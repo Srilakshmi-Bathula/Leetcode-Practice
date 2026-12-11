@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/Srilakshmi-Bathula/Leetcode-Practice/tree/master/0410-split-array-largest-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Srilakshmi-Bathula/Leetcode-Practice/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Srilakshmi-Bathula/Leetcode-Practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/Srilakshmi-Bathula/Leetcode-Practice/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/Srilakshmi-Bathula/Leetcode-Practice/tree/master/0645-set-mismatch) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Srilakshmi-Bathula/Leetcode-Practice/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Srilakshmi-Bathula/Leetcode-Practice/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Srilakshmi-Bathula/Leetcode-Practice/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Srilakshmi-Bathula/Leetcode-Practice/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Srilakshmi-Bathula/Leetcode-Practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/Srilakshmi-Bathula/Leetcode-Practice/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/Srilakshmi-Bathula/Leetcode-Practice/tree/master/0645-set-mismatch) |
 | [2784-check-if-array-is-good](https://github.com/Srilakshmi-Bathula/Leetcode-Practice/tree/master/2784-check-if-array-is-good) |
 ## Sorting
@@ -114,4 +116,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Srilakshmi-Bathula/Leetcode-Practice/tree/master/0287-find-the-duplicate-number) |
+## Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/Srilakshmi-Bathula/Leetcode-Practice/tree/master/0496-next-greater-element-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/Srilakshmi-Bathula/Leetcode-Practice/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
